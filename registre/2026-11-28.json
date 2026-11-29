@@ -12,7 +12,10 @@
    "cote": 3.8,
    "coteFr": 3.55,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "0-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -26,7 +29,10 @@
    "cote": 2.5,
    "coteFr": 2.35,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "2-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -40,7 +46,10 @@
    "cote": 2.46,
    "coteFr": null,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-2",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T07:23:30.600Z"
   },
@@ -54,7 +63,10 @@
    "cote": 4.8,
    "coteFr": 4.25,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "1-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -68,7 +80,10 @@
    "cote": 1.66,
    "coteFr": 1.52,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "0-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -82,7 +97,10 @@
    "cote": 3.77,
    "coteFr": 3.4,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "3-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -96,7 +114,10 @@
    "cote": 3.4,
    "coteFr": 3.17,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "3-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -110,7 +131,10 @@
    "cote": 1.53,
    "coteFr": 1.44,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "3-0",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -124,7 +148,10 @@
    "cote": 3.15,
    "coteFr": null,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "2-1",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -138,7 +165,10 @@
    "cote": 3.21,
    "coteFr": null,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "2-3",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -152,7 +182,10 @@
    "cote": 1.7,
    "coteFr": 1.61,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "2-7",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -166,7 +199,10 @@
    "cote": 2.54,
    "coteFr": null,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-4",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -180,7 +216,10 @@
    "cote": 4.3,
    "coteFr": null,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "0-2",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -194,7 +233,10 @@
    "cote": 2.38,
    "coteFr": null,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "3-0",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -208,7 +250,10 @@
    "cote": 2.46,
    "coteFr": null,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "2-2",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T07:23:30.600Z"
   },
@@ -222,7 +267,10 @@
    "cote": 3.36,
    "coteFr": 3.1,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "4-0",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T07:23:30.600Z"
   },
@@ -236,7 +284,10 @@
    "cote": 3.11,
    "coteFr": 2.77,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "3-2",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -250,7 +301,10 @@
    "cote": 1.83,
    "coteFr": 1.66,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "3-4",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -264,7 +318,10 @@
    "cote": 2.44,
    "coteFr": 2.2,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "0-2",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -278,7 +335,10 @@
    "cote": 4.8,
    "coteFr": 4,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "4-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -292,7 +352,10 @@
    "cote": 3.77,
    "coteFr": 3.5,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "1-2",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T07:23:30.600Z"
   },
@@ -306,7 +369,10 @@
    "cote": 3.4,
    "coteFr": 3.2,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-1",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -320,7 +386,10 @@
    "cote": 3.07,
    "coteFr": 2.73,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "0-3",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -334,7 +403,10 @@
    "cote": 3,
    "coteFr": 2.75,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "2-1",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -348,7 +420,10 @@
    "cote": 2.18,
    "coteFr": 1.97,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-2",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -362,7 +437,10 @@
    "cote": 3.85,
    "coteFr": 3.38,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "2-2",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -376,7 +454,10 @@
    "cote": 1.26,
    "coteFr": 1.19,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "4-0",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -390,7 +471,10 @@
    "cote": 5.7,
    "coteFr": 5.1,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "2-3",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -404,7 +488,10 @@
    "cote": 2.03,
    "coteFr": 1.86,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "0-0",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   },
@@ -418,7 +505,10 @@
    "cote": 1.53,
    "coteFr": 1.47,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "0-0",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-11-28T05:54:43.815Z"
   }
