@@ -1,0 +1,34 @@
+{
+ "jour": "2026-12-01",
+ "publieLe": "2026-12-01T07:23:17.834Z",
+ "selections": [
+  {
+   "id": "2026-12-01|Crawley Town|Port Vale|dom",
+   "heure": "20:45",
+   "ligue": "Angleterre · League Two",
+   "match": "Crawley Town – Port Vale",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.8,
+   "coteFr": null,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-01T07:23:17.834Z"
+  },
+  {
+   "id": "2026-12-01|Tranmere Rovers|Salford City|dom",
+   "heure": "20:45",
+   "ligue": "Angleterre · League Two",
+   "match": "Tranmere Rovers – Salford City",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.57,
+   "coteFr": null,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-01T07:23:17.834Z"
+  }
+ ]
+}
