@@ -1,0 +1,76 @@
+{
+ "jour": "2026-12-02",
+ "publieLe": "2026-12-02T07:23:14.466Z",
+ "selections": [
+  {
+   "id": "2026-12-02|Hull City|Nottingham Forest|dom",
+   "heure": "20:30",
+   "ligue": "Angleterre · Premier League",
+   "match": "Hull City – Nottingham Forest",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 4.1,
+   "coteFr": 3.75,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-02T07:23:14.466Z"
+  },
+  {
+   "id": "2026-12-02|Manchester City|Leeds United|dom",
+   "heure": "20:30",
+   "ligue": "Angleterre · Premier League",
+   "match": "Manchester City – Leeds United",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.7,
+   "coteFr": 1.56,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-02T07:23:14.466Z"
+  },
+  {
+   "id": "2026-12-02|Hearts|Aberdeen|dom",
+   "heure": "20:45",
+   "ligue": "Écosse · Premiership",
+   "match": "Hearts – Aberdeen",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.56,
+   "coteFr": 1.45,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-02T07:23:14.466Z"
+  },
+  {
+   "id": "2026-12-02|Brentford|Arsenal|dom",
+   "heure": "21:15",
+   "ligue": "Angleterre · Premier League",
+   "match": "Brentford – Arsenal",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 4.1,
+   "coteFr": 3.68,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-02T07:23:14.466Z"
+  },
+  {
+   "id": "2026-12-02|Barcelona|Atlético Madrid|dom",
+   "heure": "21:30",
+   "ligue": "Espagne · Liga",
+   "match": "Barcelona – Atlético Madrid",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.46,
+   "coteFr": 1.35,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-02T07:23:14.466Z"
+  }
+ ]
+}
