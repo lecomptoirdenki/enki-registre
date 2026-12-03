@@ -1,0 +1,20 @@
+{
+ "jour": "2026-12-03",
+ "publieLe": "2026-12-03T07:22:42.699Z",
+ "selections": [
+  {
+   "id": "2026-12-03|Tottenham Hotspur|Fulham|dom",
+   "heure": "21:00",
+   "ligue": "Angleterre · Premier League",
+   "match": "Tottenham Hotspur – Fulham",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.82,
+   "coteFr": 1.69,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-03T07:22:42.699Z"
+  }
+ ]
+}
