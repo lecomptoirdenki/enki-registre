@@ -1,0 +1,48 @@
+{
+ "jour": "2026-12-04",
+ "publieLe": "2026-12-04T07:23:17.997Z",
+ "selections": [
+  {
+   "id": "2026-12-04|Galatasaray|Çaykur Rizespor|dom",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Galatasaray – Çaykur Rizespor",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.38,
+   "coteFr": 1.31,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-04T07:23:17.997Z"
+  },
+  {
+   "id": "2026-12-04|Bologna|AS Roma|ext",
+   "heure": "20:45",
+   "ligue": "Italie · Serie A",
+   "match": "Bologna – AS Roma",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.75,
+   "coteFr": 1.65,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-04T07:23:17.997Z"
+  },
+  {
+   "id": "2026-12-04|Sheffield United|West Ham United|dom",
+   "heure": "21:00",
+   "ligue": "Angleterre · Championship",
+   "match": "Sheffield United – West Ham United",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.2,
+   "coteFr": 2.9,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-04T07:23:17.997Z"
+  }
+ ]
+}
