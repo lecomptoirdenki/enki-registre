@@ -1,0 +1,62 @@
+{
+ "jour": "2026-12-07",
+ "publieLe": "2026-12-07T04:41:04.094Z",
+ "selections": [
+  {
+   "id": "2026-12-07|Kasimpasa SK|Goztepe|nul",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Kasimpasa SK – Goztepe",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.6,
+   "coteFr": 3.25,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-07T04:41:04.094Z"
+  },
+  {
+   "id": "2026-12-07|Córdoba|Las Palmas|dom",
+   "heure": "18:30",
+   "ligue": "Espagne · Liga 2",
+   "match": "Córdoba – Las Palmas",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.81,
+   "coteFr": 1.64,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-07T04:41:04.094Z"
+  },
+  {
+   "id": "2026-12-07|Fiorentina|Cagliari|dom",
+   "heure": "20:45",
+   "ligue": "Italie · Serie A",
+   "match": "Fiorentina – Cagliari",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.75,
+   "coteFr": 1.65,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-07T04:41:04.094Z"
+  },
+  {
+   "id": "2026-12-07|Sevilla|Málaga|dom",
+   "heure": "21:00",
+   "ligue": "Espagne · Liga",
+   "match": "Sevilla – Málaga",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.5,
+   "coteFr": 1.38,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-07T04:41:04.094Z"
+  }
+ ]
+}
