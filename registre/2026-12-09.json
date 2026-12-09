@@ -1,0 +1,90 @@
+{
+ "jour": "2026-12-09",
+ "publieLe": "2026-12-09T07:23:29.285Z",
+ "selections": [
+  {
+   "id": "2026-12-09|Arezzo|Cesena FC|nul",
+   "heure": "20:00",
+   "ligue": "Italie · Serie B",
+   "match": "Arezzo – Cesena FC",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.2,
+   "coteFr": 2.95,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-09T07:23:29.285Z"
+  },
+  {
+   "id": "2026-12-09|Empoli|Südtirol|nul",
+   "heure": "20:00",
+   "ligue": "Italie · Serie B",
+   "match": "Empoli – Südtirol",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.2,
+   "coteFr": 2.95,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-09T07:23:29.285Z"
+  },
+  {
+   "id": "2026-12-09|US Catanzaro 1929|Virtus Entella|nul",
+   "heure": "20:00",
+   "ligue": "Italie · Serie B",
+   "match": "US Catanzaro 1929 – Virtus Entella",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.35,
+   "coteFr": 3.05,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-09T07:23:29.285Z"
+  },
+  {
+   "id": "2026-12-09|Lincoln City|Stoke City|dom",
+   "heure": "20:45",
+   "ligue": "Angleterre · Championship",
+   "match": "Lincoln City – Stoke City",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.4,
+   "coteFr": 3,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-09T07:23:29.285Z"
+  },
+  {
+   "id": "2026-12-09|Preston North End|Portsmouth|dom",
+   "heure": "20:45",
+   "ligue": "Angleterre · Championship",
+   "match": "Preston North End – Portsmouth",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.2,
+   "coteFr": 2.93,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-09T07:23:29.285Z"
+  },
+  {
+   "id": "2026-12-09|Andorra CF|Mallorca|nul",
+   "heure": "21:00",
+   "ligue": "Espagne · Liga 2",
+   "match": "Andorra CF – Mallorca",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.3,
+   "coteFr": 3.05,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-09T07:23:29.285Z"
+  }
+ ]
+}
