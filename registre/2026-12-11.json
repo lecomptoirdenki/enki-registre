@@ -1,0 +1,90 @@
+{
+ "jour": "2026-12-11",
+ "publieLe": "2026-12-11T07:23:14.392Z",
+ "selections": [
+  {
+   "id": "2026-12-11|Çorum FK|Amed SK|nul",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Çorum FK – Amed SK",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.65,
+   "coteFr": 3.3,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-11T07:23:14.392Z"
+  },
+  {
+   "id": "2026-12-11|Genk|Leuven|dom",
+   "heure": "20:45",
+   "ligue": "Belgique · Pro League",
+   "match": "Genk – Leuven",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.63,
+   "coteFr": 1.5,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-11T07:23:14.392Z"
+  },
+  {
+   "id": "2026-12-11|Udinese|Frosinone|ext",
+   "heure": "20:45",
+   "ligue": "Italie · Serie A",
+   "match": "Udinese – Frosinone",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 2.27,
+   "coteFr": 2.1,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-11T07:23:14.392Z"
+  },
+  {
+   "id": "2026-12-11|Bolton Wanderers|Wrexham AFC|dom",
+   "heure": "21:00",
+   "ligue": "Angleterre · Championship",
+   "match": "Bolton Wanderers – Wrexham AFC",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 2.82,
+   "coteFr": 2.55,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-11T07:23:14.392Z"
+  },
+  {
+   "id": "2026-12-11|Elche CF|Sevilla|ext",
+   "heure": "21:00",
+   "ligue": "Espagne · Liga",
+   "match": "Elche CF – Sevilla",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 2.04,
+   "coteFr": 1.88,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-11T07:23:14.392Z"
+  },
+  {
+   "id": "2026-12-11|Académico de Viseu|Arouca|nul",
+   "heure": "21:15",
+   "ligue": "Portugal · Liga",
+   "match": "Académico de Viseu – Arouca",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.4,
+   "coteFr": 3.2,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-11T07:23:14.392Z"
+  }
+ ]
+}
