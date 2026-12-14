@@ -1,0 +1,34 @@
+{
+ "jour": "2026-12-14",
+ "publieLe": "2026-12-14T07:15:12.987Z",
+ "selections": [
+  {
+   "id": "2026-12-14|AE Kifisia FC|OFI Crete|ext",
+   "heure": "18:00",
+   "ligue": "Grèce · Super League",
+   "match": "AE Kifisia FC – OFI Crete",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 4.1,
+   "coteFr": 3.78,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-14T07:15:12.987Z"
+  },
+  {
+   "id": "2026-12-14|Gazişehir Gaziantep|Besiktas JK|ext",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Gazişehir Gaziantep – Besiktas JK",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.6,
+   "coteFr": 1.48,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-14T07:15:12.987Z"
+  }
+ ]
+}
