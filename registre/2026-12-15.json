@@ -1,0 +1,34 @@
+{
+ "jour": "2026-12-15",
+ "publieLe": "2026-12-15T07:15:10.973Z",
+ "selections": [
+  {
+   "id": "2026-12-15|Colchester United|Port Vale|dom",
+   "heure": "20:45",
+   "ligue": "Angleterre · League Two",
+   "match": "Colchester United – Port Vale",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.5,
+   "coteFr": null,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-15T07:15:10.973Z"
+  },
+  {
+   "id": "2026-12-15|Peterborough United|Notts County|dom",
+   "heure": "20:45",
+   "ligue": "Angleterre · League One",
+   "match": "Peterborough United – Notts County",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 2.44,
+   "coteFr": null,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-15T07:15:10.973Z"
+  }
+ ]
+}
