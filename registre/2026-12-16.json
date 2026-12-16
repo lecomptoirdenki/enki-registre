@@ -1,0 +1,20 @@
+{
+ "jour": "2026-12-16",
+ "publieLe": "2026-12-16T07:15:11.515Z",
+ "selections": [
+  {
+   "id": "2026-12-16|Atromitos Athens|AEK Athens|ext",
+   "heure": "18:00",
+   "ligue": "Grèce · Super League",
+   "match": "Atromitos Athens – AEK Athens",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.5,
+   "coteFr": 1.42,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-16T07:15:11.515Z"
+  }
+ ]
+}
