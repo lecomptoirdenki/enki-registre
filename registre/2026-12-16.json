@@ -12,7 +12,10 @@
    "cote": 1.5,
    "coteFr": 1.42,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "0-3",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-12-16T07:15:11.515Z"
   }

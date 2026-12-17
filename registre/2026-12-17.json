@@ -1,0 +1,20 @@
+{
+ "jour": "2026-12-17",
+ "publieLe": "2026-12-17T07:15:10.729Z",
+ "selections": [
+  {
+   "id": "2026-12-17|Crewe Alexandra|Salford City|dom",
+   "heure": "21:00",
+   "ligue": "Angleterre · League Two",
+   "match": "Crewe Alexandra – Salford City",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.35,
+   "coteFr": null,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-17T07:15:10.729Z"
+  }
+ ]
+}
