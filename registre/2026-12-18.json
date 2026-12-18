@@ -1,0 +1,76 @@
+{
+ "jour": "2026-12-18",
+ "publieLe": "2026-12-18T07:15:10.801Z",
+ "selections": [
+  {
+   "id": "2026-12-18|Amed SK|Goztepe|dom",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Amed SK – Goztepe",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 2.36,
+   "coteFr": 2.08,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-18T07:15:10.801Z"
+  },
+  {
+   "id": "2026-12-18|Kasimpasa SK|Fenerbahce|ext",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Kasimpasa SK – Fenerbahce",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.5,
+   "coteFr": 1.42,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-18T07:15:10.801Z"
+  },
+  {
+   "id": "2026-12-18|Frosinone|Lazio|ext",
+   "heure": "18:30",
+   "ligue": "Italie · Serie A",
+   "match": "Frosinone – Lazio",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 2.22,
+   "coteFr": 2.02,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-18T07:15:10.801Z"
+  },
+  {
+   "id": "2026-12-18|Lecce|Inter Milan|ext",
+   "heure": "20:45",
+   "ligue": "Italie · Serie A",
+   "match": "Lecce – Inter Milan",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.31,
+   "coteFr": 1.27,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-18T07:15:10.801Z"
+  },
+  {
+   "id": "2026-12-18|Royal Antwerp|Leuven|nul",
+   "heure": "20:45",
+   "ligue": "Belgique · Pro League",
+   "match": "Royal Antwerp – Leuven",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.68,
+   "coteFr": 3.37,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-18T07:15:10.801Z"
+  }
+ ]
+}
