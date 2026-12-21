@@ -1,0 +1,34 @@
+{
+ "jour": "2026-12-21",
+ "publieLe": "2026-12-21T07:15:10.766Z",
+ "selections": [
+  {
+   "id": "2026-12-21|Trabzonspor|Kocaelispor|dom",
+   "heure": "18:00",
+   "ligue": "Turquie · Süper Lig",
+   "match": "Trabzonspor – Kocaelispor",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.53,
+   "coteFr": 1.43,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-21T07:15:10.766Z"
+  },
+  {
+   "id": "2026-12-21|Rio Ave FC|Benfica|ext",
+   "heure": "19:45",
+   "ligue": "Portugal · Liga",
+   "match": "Rio Ave FC – Benfica",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.13,
+   "coteFr": 1.09,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-21T07:15:10.766Z"
+  }
+ ]
+}
