@@ -1,0 +1,34 @@
+{
+ "jour": "2026-12-28",
+ "publieLe": "2026-12-28T07:15:10.916Z",
+ "selections": [
+  {
+   "id": "2026-12-28|CS Maritimo|Braga|ext",
+   "heure": "19:00",
+   "ligue": "Portugal · Liga",
+   "match": "CS Maritimo – Braga",
+   "marche": "1N2",
+   "camp": "2",
+   "cote": 1.72,
+   "coteFr": 1.64,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-28T07:15:10.916Z"
+  },
+  {
+   "id": "2026-12-28|Gil Vicente|Arouca|nul",
+   "heure": "19:45",
+   "ligue": "Portugal · Liga",
+   "match": "Gil Vicente – Arouca",
+   "marche": "1N2",
+   "camp": "N",
+   "cote": 3.45,
+   "coteFr": 3.22,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-28T07:15:10.916Z"
+  }
+ ]
+}

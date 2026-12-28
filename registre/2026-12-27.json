@@ -12,7 +12,10 @@
    "cote": 3.3,
    "coteFr": 3.1,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-1",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -26,7 +29,10 @@
    "cote": 1.61,
    "coteFr": 1.45,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-0",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -40,7 +46,10 @@
    "cote": 3.25,
    "coteFr": 2.95,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-1",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -54,7 +63,10 @@
    "cote": 3.05,
    "coteFr": 2.85,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "0-3",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -68,7 +80,10 @@
    "cote": 3.25,
    "coteFr": 3,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "1-0",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -82,7 +97,10 @@
    "cote": 3.5,
    "coteFr": 3.2,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "2-0",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -96,7 +114,10 @@
    "cote": 1.66,
    "coteFr": 1.57,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "3-0",
+    "gagne": true
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -110,7 +131,10 @@
    "cote": 3.55,
    "coteFr": 3.3,
    "inverse": true,
-   "resultat": null,
+   "resultat": {
+    "score": "2-1",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   },
@@ -124,7 +148,10 @@
    "cote": 3.15,
    "coteFr": 2.95,
    "inverse": false,
-   "resultat": null,
+   "resultat": {
+    "score": "2-3",
+    "gagne": false
+   },
    "avant": true,
    "deposeLe": "2026-12-27T07:15:11.171Z"
   }
