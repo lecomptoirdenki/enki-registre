@@ -1,0 +1,20 @@
+{
+ "jour": "2026-12-30",
+ "publieLe": "2026-12-30T07:15:11.827Z",
+ "selections": [
+  {
+   "id": "2026-12-30|Crystal Palace|Bournemouth|dom",
+   "heure": "20:30",
+   "ligue": "Angleterre · Premier League",
+   "match": "Crystal Palace – Bournemouth",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.86,
+   "coteFr": 3.65,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2026-12-30T07:15:11.827Z"
+  }
+ ]
+}
