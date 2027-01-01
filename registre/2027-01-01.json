@@ -1,0 +1,76 @@
+{
+ "jour": "2027-01-01",
+ "publieLe": "2027-01-01T07:15:11.874Z",
+ "selections": [
+  {
+   "id": "2027-01-01|Bristol City|West Ham United|dom",
+   "heure": "16:00",
+   "ligue": "Angleterre · Championship",
+   "match": "Bristol City – West Ham United",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 5.6,
+   "coteFr": 4.75,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2027-01-01T07:15:11.874Z"
+  },
+  {
+   "id": "2027-01-01|Newport County|Barnet|dom",
+   "heure": "16:00",
+   "ligue": "Angleterre · League Two",
+   "match": "Newport County – Barnet",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 2.94,
+   "coteFr": null,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2027-01-01T07:15:11.874Z"
+  },
+  {
+   "id": "2027-01-01|York City|Salford City|dom",
+   "heure": "16:00",
+   "ligue": "Angleterre · League Two",
+   "match": "York City – Salford City",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 2.3,
+   "coteFr": null,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2027-01-01T07:15:11.874Z"
+  },
+  {
+   "id": "2027-01-01|Burnley|Sheffield United|dom",
+   "heure": "18:30",
+   "ligue": "Angleterre · Championship",
+   "match": "Burnley – Sheffield United",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 3.35,
+   "coteFr": 2.93,
+   "inverse": true,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2027-01-01T07:15:11.874Z"
+  },
+  {
+   "id": "2027-01-01|Leeds United|Everton|dom",
+   "heure": "21:00",
+   "ligue": "Angleterre · Premier League",
+   "match": "Leeds United – Everton",
+   "marche": "1N2",
+   "camp": "1",
+   "cote": 1.88,
+   "coteFr": 1.78,
+   "inverse": false,
+   "resultat": null,
+   "avant": true,
+   "deposeLe": "2027-01-01T07:15:11.874Z"
+  }
+ ]
+}
